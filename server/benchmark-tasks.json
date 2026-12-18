@@ -1,0 +1,12 @@
+[
+  { "id": "softmax", "question": "Which function converts a vector of raw scores (logits) into a probability distribution that sums to 1?", "options": ["ReLU", "Softmax", "Tanh", "Step function"], "expect": ["softmax"] },
+  { "id": "overfitting", "question": "A model reaches 99% training accuracy but only 70% validation accuracy. What is the most likely problem?", "options": ["Underfitting", "Overfitting", "Too little training time", "A bug in the loss function"], "expect": ["overfit"] },
+  { "id": "learning-rate", "question": "In gradient descent, what happens if the learning rate is set too large?", "options": ["It always converges faster", "Updates may overshoot the minimum and diverge", "The gradient becomes exactly zero", "The model underfits less"], "expect": ["gradient descent", "learning rate"] },
+  { "id": "cross-entropy", "question": "Which loss is most commonly used for multi-class classification with softmax outputs?", "options": ["Mean squared error", "Cross-entropy loss", "Hinge loss", "Huber loss"], "expect": ["cross-entropy", "cross entropy"] },
+  { "id": "dropout", "question": "What is the main purpose of dropout in a neural network?", "options": ["Speed up inference", "Reduce overfitting by randomly disabling units during training", "Increase the learning rate", "Normalize the inputs"], "expect": ["dropout"] },
+  { "id": "attention", "question": "In self-attention, what do the query and key vectors compute together?", "options": ["Positional encodings", "Attention scores via a scaled dot product", "Layer normalization statistics", "Token embeddings"], "expect": ["attention"] },
+  { "id": "batch-norm", "question": "Batch normalization normalizes activations using which statistics?", "options": ["Mean and variance of the mini-batch", "Global min and max of the dataset", "Median of the weights", "Norm of the gradient"], "expect": ["batch norm", "normalization"] },
+  { "id": "bias-variance", "question": "A very high-degree polynomial fits the noise in the training data. In the bias-variance tradeoff this model has:", "options": ["High bias, low variance", "Low bias, high variance", "High bias, high variance", "Low bias, low variance"], "expect": ["bias", "variance"] },
+  { "id": "sel-vanishing-gradient", "question": "vanishing gradients", "options": [], "expect": ["vanishing gradient"] },
+  { "id": "sel-embeddings", "question": "word embeddings", "options": [], "expect": ["embedding"] }
+]

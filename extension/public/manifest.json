@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "AI Concept Explainer",
+  "version": "1.0.0",
+  "description": "Click \"Explain Concept\" on a quiz question to learn the underlying concept, from basics to technical depth.",
+  "permissions": ["sidePanel", "tabs", "scripting"],
+  "host_permissions": [
+    "https://axiom.theschoolofai.in/*",
+    "http://localhost:8787/*"
+  ],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "side_panel": { "default_path": "sidepanel.html" },
+  "action": { "default_title": "AI Concept Explainer" },
+  "content_scripts": [
+    {
+      "matches": ["https://axiom.theschoolofai.in/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

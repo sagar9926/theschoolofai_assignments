@@ -1,0 +1,226 @@
+{
+  "openai/gpt-oss-120b": [
+    {
+      "id": "softmax",
+      "valid": true,
+      "validFirstTry": true,
+      "success": true,
+      "firstTokenMs": 1552,
+      "totalMs": 1554,
+      "promptTokens": 491,
+      "completionTokens": 539,
+      "error": ""
+    },
+    {
+      "id": "overfitting",
+      "valid": true,
+      "validFirstTry": true,
+      "success": true,
+      "firstTokenMs": 1894,
+      "totalMs": 1895,
+      "promptTokens": 500,
+      "completionTokens": 644,
+      "error": ""
+    },
+    {
+      "id": "learning-rate",
+      "valid": true,
+      "validFirstTry": true,
+      "success": true,
+      "firstTokenMs": 1621,
+      "totalMs": 1622,
+      "promptTokens": 500,
+      "completionTokens": 537,
+      "error": ""
+    },
+    {
+      "id": "cross-entropy",
+      "valid": true,
+      "validFirstTry": true,
+      "success": true,
+      "firstTokenMs": 1503,
+      "totalMs": 1504,
+      "promptTokens": 489,
+      "completionTokens": 669,
+      "error": ""
+    },
+    {
+      "id": "dropout",
+      "valid": true,
+      "validFirstTry": false,
+      "success": true,
+      "firstTokenMs": 1981,
+      "totalMs": 3597,
+      "promptTokens": 1625,
+      "completionTokens": 1199,
+      "error": ""
+    },
+    {
+      "id": "attention",
+      "valid": true,
+      "validFirstTry": true,
+      "success": true,
+      "firstTokenMs": 1889,
+      "totalMs": 1890,
+      "promptTokens": 492,
+      "completionTokens": 652,
+      "error": ""
+    },
+    {
+      "id": "batch-norm",
+      "valid": true,
+      "validFirstTry": true,
+      "success": true,
+      "firstTokenMs": 1644,
+      "totalMs": 1644,
+      "promptTokens": 494,
+      "completionTokens": 569,
+      "error": ""
+    },
+    {
+      "id": "bias-variance",
+      "valid": true,
+      "validFirstTry": true,
+      "success": true,
+      "firstTokenMs": 2129,
+      "totalMs": 2130,
+      "promptTokens": 505,
+      "completionTokens": 687,
+      "error": ""
+    },
+    {
+      "id": "sel-vanishing-gradient",
+      "valid": true,
+      "validFirstTry": true,
+      "success": true,
+      "firstTokenMs": 1479,
+      "totalMs": 1479,
+      "promptTokens": 457,
+      "completionTokens": 479,
+      "error": ""
+    },
+    {
+      "id": "sel-embeddings",
+      "valid": true,
+      "validFirstTry": true,
+      "success": true,
+      "firstTokenMs": 1331,
+      "totalMs": 1331,
+      "promptTokens": 456,
+      "completionTokens": 475,
+      "error": ""
+    }
+  ],
+  "openai/gpt-oss-20b": [
+    {
+      "id": "softmax",
+      "valid": true,
+      "validFirstTry": true,
+      "success": true,
+      "firstTokenMs": 988,
+      "totalMs": 988,
+      "promptTokens": 491,
+      "completionTokens": 542,
+      "error": ""
+    },
+    {
+      "id": "overfitting",
+      "valid": true,
+      "validFirstTry": true,
+      "success": true,
+      "firstTokenMs": 979,
+      "totalMs": 979,
+      "promptTokens": 500,
+      "completionTokens": 496,
+      "error": ""
+    },
+    {
+      "id": "learning-rate",
+      "valid": true,
+      "validFirstTry": true,
+      "success": true,
+      "firstTokenMs": 942,
+      "totalMs": 946,
+      "promptTokens": 500,
+      "completionTokens": 448,
+      "error": ""
+    },
+    {
+      "id": "cross-entropy",
+      "valid": true,
+      "validFirstTry": true,
+      "success": true,
+      "firstTokenMs": 1050,
+      "totalMs": 1050,
+      "promptTokens": 489,
+      "completionTokens": 536,
+      "error": ""
+    },
+    {
+      "id": "dropout",
+      "valid": true,
+      "validFirstTry": true,
+      "success": true,
+      "firstTokenMs": 2060,
+      "totalMs": 2061,
+      "promptTokens": 493,
+      "completionTokens": 529,
+      "error": ""
+    },
+    {
+      "id": "attention",
+      "valid": true,
+      "validFirstTry": true,
+      "success": true,
+      "firstTokenMs": 948,
+      "totalMs": 949,
+      "promptTokens": 492,
+      "completionTokens": 409,
+      "error": ""
+    },
+    {
+      "id": "batch-norm",
+      "valid": true,
+      "validFirstTry": true,
+      "success": true,
+      "firstTokenMs": 1125,
+      "totalMs": 1126,
+      "promptTokens": 494,
+      "completionTokens": 623,
+      "error": ""
+    },
+    {
+      "id": "bias-variance",
+      "valid": true,
+      "validFirstTry": true,
+      "success": true,
+      "firstTokenMs": 954,
+      "totalMs": 954,
+      "promptTokens": 505,
+      "completionTokens": 511,
+      "error": ""
+    },
+    {
+      "id": "sel-vanishing-gradient",
+      "valid": true,
+      "validFirstTry": true,
+      "success": true,
+      "firstTokenMs": 745,
+      "totalMs": 746,
+      "promptTokens": 457,
+      "completionTokens": 355,
+      "error": ""
+    },
+    {
+      "id": "sel-embeddings",
+      "valid": true,
+      "validFirstTry": true,
+      "success": true,
+      "firstTokenMs": 1171,
+      "totalMs": 1172,
+      "promptTokens": 456,
+      "completionTokens": 472,
+      "error": ""
+    }
+  ]
+}
