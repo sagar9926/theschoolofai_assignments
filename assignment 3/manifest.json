@@ -1,0 +1,6 @@
+{"manifest_version":3,"name":"Job Application Agent","version":"1.0",
+"permissions":["sidePanel","storage","scripting","tabs","alarms","notifications"],
+"host_permissions":["<all_urls>"],
+"background":{"service_worker":"background.js"},
+"side_panel":{"default_path":"panel.html"},
+"action":{"default_title":"Open Job Agent"}}

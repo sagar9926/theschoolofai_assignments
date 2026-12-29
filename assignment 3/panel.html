@@ -1,0 +1,18 @@
+<!doctype html><meta charset="utf-8">
+<style>
+:root{color-scheme:light dark}
+body{font:14px/1.45 system-ui,sans-serif;margin:12px}
+textarea,input{box-sizing:border-box;width:100%;font:inherit;margin:4px 0}
+.m{border-left:3px solid #888;padding:4px 8px;margin:8px 0;white-space:pre-wrap;overflow-wrap:anywhere}
+.user{border-color:#2563eb}.call{border-color:#d97706}.result{border-color:#059669}.error{border-color:#dc2626}
+</style>
+<details><summary>Settings</summary>
+<input id="key" type="password" placeholder="Gemini API key">
+<input id="model" placeholder="Model">
+<label>Resume (PDF, DOCX or TXT)<input id="resume" type="file" accept=".pdf,.docx,.txt"></label>
+<div id="resumeStatus">No resume uploaded</div>
+<button id="save">Save settings</button></details>
+<div id="chat"></div>
+<textarea id="q" rows="3" placeholder="Check this job against my resume, save it and remind me 3 days before the deadline"></textarea>
+<button id="send">Send</button> <button id="log">Download log</button> <button id="clear">New chat</button>
+<script src="lib/mammoth.browser.min.js"></script><script src="tools.js"></script><script src="panel.js"></script>
